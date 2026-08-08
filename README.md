@@ -1,73 +1,67 @@
+
 <div align="center">
 
 <!-- عنوان متحرک بنفش نئونی -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=38&duration=5000&pause=1000&color=BD93F9&background=0D111700&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I'm+Arezoo;Data+Scientist+%7C+ML+%26+Computer+Vision;Python+%E2%9A%A1+YOLO+%E2%9A%A1+Gradio+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=38&duration=5000&pause=1000&color=BD93F9&background=0D111700&center=true&vCenter=true&width=1000&lines=Hi+👋+I'm+Arezoo;Data+Scientist+|+B2B+Analytics;+Python+⚡+Business+Intelligence+⚡;+Power+BI+⚡+SQL✨" alt="Typing SVG" />
 
 <br/><br/>
 
 <br/><br/>
 
 ### Work Experience
-| Period                  | Role                              | Company                          | Key Responsibilities |
-|-------------------------|-----------------------------------|----------------------------------|----------------------|
-| July 2025 – Present     | Data Scientist                    | Zagrosroosh Industrial Group, Tehran | - Data collection (Web scraping, Telegram bot)<br>- EDA, cleaning, visualization (dashboards/reports)<br>- Process improvement across teams |
-| Jun 2025 – July 2025    | Data Scientist & AI Specialist    | Faramohajerat, Tehran            | - Dataset preparation (labeling, augmentation)<br>- Odoo ERP development/customization<br>- Web design (WordPress, HTML/CSS) |
-| Nov 2023 – Jun 2025     | Data Scientist & AI Specialist    | Freelance (Online)               | - Data collection/preparation<br>- Visualization & analysis<br>- Building/improving AI models |
 
-<br/>
+| Period | Role | Company | Key Responsibilities |
+| --- | --- | --- | --- |
+| July 2025 – Present | Data Scientist & B2B Sales Strategy Team Lead | Zagrosroosh Industrial Group, Tehran | - B2B sales & marketing analytics<br>- Lead, customer and sales funnel analysis<br>- KPI reporting, dashboards and data-driven insights<br>- Team coordination and business process improvement |
+| Jun 2024 – July 2025 | Data Scientist & AI Specialist | Faramohajerat, Tehran | - Sales, marketing and website data analysis<br>- KPI reporting and dashboard development<br>- Data preparation and visualization<br>- AI/ML dataset preparation and Odoo ERP customization |
+| Nov 2023 – Sep 2025 | Freelance Data Scientist & Data Analyst | Freelance | - Data collection, preparation and exploratory analysis<br>- Data visualization and business reporting<br>- Machine learning model development and improvement<br>- Data-driven solutions for client projects |
+
 
 ### Tools & Skills
-<table align="center">
-<tr>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/material-icon-theme--python.svg?raw=true" width="48"/><br><b>Python</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/material-icon-theme--pytorch.svg?raw=true" width="48"/><br><b>PyTorch</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/devicon--scikitlearn.svg?raw=true" width="48"/><br><b>Scikit-Learn</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/devicon--pandas.svg?raw=true" width="48"/><br><b>Pandas</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/devicon--numpy.svg?raw=true" width="48"/><br><b>NumPy</b></td>
-</tr>
-<tr>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/devicon--vscode.svg?raw=true" width="48"/><br><b>VS Code</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/devicon--jupyter-wordmark.svg?raw=true" width="48"/><br><b>Jupyter</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/logos--seaborn-icon.svg?raw=true" width="48"/><br><b>Seaborn</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/logos--microsoft-power-bi.svg?raw=true" width="48"/><br><b>Power BI</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/logos--metabase.svg?raw=true" width="48"/><br><b>Metabase</b></td>
-</tr>
-<tr>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/skill-icons--wordpress.svg?raw=true" width="48"/><br><b>WordPress</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/devicon--figma.svg?raw=true" width="48"/><br><b>Figma</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/logos--html-5.svg?raw=true" width="48"/><br><br><b>HTML</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/vscode-icons--file-type-css2.svg?raw=true" width="48"/><br><b>CSS</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/simple-icons--roboflow.svg?raw=true" width="48"/><br><b>Roboflow</b></td>
-</tr>
-<tr>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/simple-icons--n8n.svg?raw=true" width="48"/><br><b>n8n</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/simple-icons--yolo.svg?raw=true" width="48"/><br><b>YOLO</b></td>
-<td align="center" width="110"><img src="https://github.com/ArezooAraste/ArezooAraste/blob/main/vscode-icons--file-type-excel.svg?raw=true" width="48"/><br><b>Excel</b></td>
-</tr>
-</table>
 
-<br/><br/>
+<!-- Keep your existing skill icons / animated skill grid here -->
+
+**Data & BI:**  
+Power BI • DAX • Power Query • SQL • Excel • Data Modeling • Data Visualization
+
+**Data Analytics:**  
+Python • Pandas • NumPy • Exploratory Data Analysis • Statistical Analysis
+
+**B2B Sales & Marketing Analytics:**  
+Sales Funnel Analysis • Lead Analysis • Customer Segmentation • Conversion Analysis • Marketing Analytics • KPI Development
+
+**Machine Learning & AI:**  
+Scikit-learn • Machine Learning • Deep Learning • Computer Vision • OpenCV • YOLO
+
+**Development & Tools:**  
+Git • GitHub • HTML • CSS • WordPress • Odoo
+
 
 ### Latest Projects
-<table align="center">
-<tr>
-<td align="center"><a href="https://github.com/ArezooAraste/smart-telegram-bot" src="https://github-readme-stats.vercel.app/api/pin/?username=ArezooAraste&repo=smart-telegram-bot&theme=dracula"/></a><br>Smart Telegram Bot<br>Automation + NLP (Keywords + Regex)</td>
-<td align="center"><a href="https://github.com/ArezooAraste/real-time-surveillance" src="https://github-readme-stats.vercel.app/api/pin/?username=ArezooAraste&repo=real-time-surveillance&theme=dracula"/></a><br>Real-time Video Surveillance<br>YOLOv8 Fine-tuning for Employee Detection</td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/ArezooAraste/tehran-house" src="https://github-readme-stats.vercel.app/api/pin/?username=ArezooAraste&repo=tehran-house&theme=dracula"/></a><br>Housing Price Forecast in Tehran<br>XGBoost Model & Visualization</td>
-<td align="center"><a href="https://github.com/ArezooAraste/children-painting" src="https://github-readme-stats.vercel.app/api/pin/?username=ArezooAraste&repo=children-painting&theme=dracula"/></a><br>Children's Painting Talent Detection<br>TensorFlow + OpenCV + Gradio</td>
-</tr>
-</table>
 
-<br/><br/>
+#### B2B Fashion Sales Analytics
+**Power BI • DAX • Data Modeling • Business Intelligence**
+
+End-to-end B2B sales analytics project focused on customer, product, revenue and sales performance analysis using a star-schema data model and interactive Power BI dashboards.
+
+#### B2B Marketing & Customer Analytics
+**Power BI • SQL • Python • Data Analytics**
+
+Analytics project focused on leads, customer acquisition, marketing campaigns, interactions and conversion performance to identify business growth opportunities.
+
+#### Machine Learning & Computer Vision
+**Python • Scikit-learn • OpenCV • YOLO**
+
+Selected machine learning and computer vision projects covering data preparation, model development, evaluation and practical AI applications.
+
 
 ### Certifications & Education
+
 - **Python Specialization**: Tehran Technical Complex + Harvard University
 - **Data Mining & Artificial Intelligence**: Tehran Technical Complex
 - **Bachelor of Chemistry**: Islamic Azad University of Karaj
 
-<br/>
+
 
 ### GitHub Stats
 <div align="center">
